@@ -1,13 +1,9 @@
-on:
-  push:
-    branches:
-      - master
-  pull_request:
+on: push
 name: CI
 jobs:
   test:
     name: Test
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
